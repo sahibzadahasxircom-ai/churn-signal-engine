@@ -1,0 +1,6 @@
+httpx
+beautifulsoup4
+google-genai
+gspread
+google-auth
+python-dotenv

@@ -1,0 +1,6 @@
+{
+  "name": "churn-signal-engine",
+  "description": "A minimal, production-ready Python pipeline that scrapes recent 1- and 2-star Shopify App Store reviews, scores churn intent with Gemini, and delivers qualified leads to Google Sheets, Slack, or the console via GitHub Actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
